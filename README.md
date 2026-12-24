@@ -15,7 +15,7 @@
 
 ---
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" /> About me
+## About me
 
 I learn Cyber Security by **building practical tools, solving CTF challenges, and documenting the process**.
 
@@ -45,35 +45,47 @@ I learn Cyber Security by **building practical tools, solving CTF challenges, an
 
 ## 🚀 Featured projects
 
-<p align="center">
-  <a href="https://github.com/adwaithsuvish/port-scanner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=port-scanner&theme=tokyonight&hide_border=true" alt="Port Scanner" />
-  </a>
-  <a href="https://github.com/adwaithsuvish/Password-Guesser">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=Password-Guesser&theme=tokyonight&hide_border=true" alt="Password Guesser" />
-  </a>
-  <a href="https://github.com/adwaithsuvish/Web-Directory-Scanner">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=Web-Directory-Scanner&theme=tokyonight&hide_border=true" alt="Web Directory Scanner" />
-  </a>
-  <a href="https://github.com/adwaithsuvish/caesar-cipher">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=caesar-cipher&theme=tokyonight&hide_border=true" alt="Caesar Cipher" />
-  </a>
-  <a href="https://github.com/adwaithsuvish/personal-website">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=personal-website&theme=tokyonight&hide_border=true" alt="Personal Website" />
-  </a>
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/adwaithsuvish/port-scanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=port-scanner&theme=tokyonight&hide_border=true" alt="Port Scanner" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/adwaithsuvish/Password-Guesser"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=Password-Guesser&theme=tokyonight&hide_border=true" alt="Password Guesser" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/adwaithsuvish/Web-Directory-Scanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=Web-Directory-Scanner&theme=tokyonight&hide_border=true" alt="Web Directory Scanner" /></a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/adwaithsuvish/caesar-cipher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=caesar-cipher&theme=tokyonight&hide_border=true" alt="Caesar Cipher" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/adwaithsuvish/personal-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=personal-website&theme=tokyonight&hide_border=true" alt="Personal Website" /></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 📊 GitHub activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=adwaithsuvish&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adwaithsuvish&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=adwaithsuvish&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adwaithsuvish&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adwaithsuvish&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adwaithsuvish&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph" />
 </p>
 
 ---
