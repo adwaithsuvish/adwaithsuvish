@@ -53,20 +53,16 @@ I learn Cyber Security by **building practical tools, solving CTF challenges, an
 
 ---
 
-## 📊 GitHub activity
+## ⏱️ Coding activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adwaithsuvish&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adwaithsuvish&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <a href="https://hackati.me/adwaithsuvish">
+    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=adwaithsuvish&api_domain=hackatime.hackclub.com&theme=radical&layout=compact" alt="Hackatime coding activity by language" />
+  </a>
 </p>
 
-### Contribution calendar
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/users/adwaithsuvish/contributions" />
-    <img src="https://github.com/users/adwaithsuvish/contributions" alt="Adwaith Suvish's GitHub contribution calendar" />
-  </picture>
+  <a href="https://hackati.me/adwaithsuvish">View my Hackatime profile</a>
 </p>
 
 ---
