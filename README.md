@@ -63,9 +63,10 @@ I learn Cyber Security by **building practical tools, solving CTF challenges, an
 ### Contribution calendar
 
 <p align="center">
-  <a href="https://github.com/adwaithsuvish">
-    <img src="https://ghchart.rshah.org/58A6FF/adwaithsuvish" alt="Adwaith Suvish's GitHub contribution calendar" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/users/adwaithsuvish/contributions" />
+    <img src="https://github.com/users/adwaithsuvish/contributions" alt="Adwaith Suvish's GitHub contribution calendar" />
+  </picture>
 </p>
 
 ---
