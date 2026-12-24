@@ -45,47 +45,27 @@ I learn Cyber Security by **building practical tools, solving CTF challenges, an
 
 ## 🚀 Featured projects
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/adwaithsuvish/port-scanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=port-scanner&theme=tokyonight&hide_border=true" alt="Port Scanner" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/adwaithsuvish/Password-Guesser"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=Password-Guesser&theme=tokyonight&hide_border=true" alt="Password Guesser" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/adwaithsuvish/Web-Directory-Scanner"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=Web-Directory-Scanner&theme=tokyonight&hide_border=true" alt="Web Directory Scanner" /></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/adwaithsuvish/caesar-cipher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=caesar-cipher&theme=tokyonight&hide_border=true" alt="Caesar Cipher" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/adwaithsuvish/personal-website"><img src="https://github-readme-stats.vercel.app/api/pin/?username=adwaithsuvish&repo=personal-website&theme=tokyonight&hide_border=true" alt="Personal Website" /></a>
-    </td>
-  </tr>
-</table>
+| Project | Project |
+|:---|:---|
+| **[🔍 Port Scanner](https://github.com/adwaithsuvish/port-scanner)**<br>Multithreaded TCP/UDP port discovery across 65,535 ports. | **[🔐 Password Guesser](https://github.com/adwaithsuvish/Password-Guesser)**<br>Generates likely passwords to demonstrate weak-password risks. |
+| **[🌐 Web Directory Scanner](https://github.com/adwaithsuvish/Web-Directory-Scanner)**<br>Discovers website directories using a predefined wordlist. | **[🔑 Caesar Cipher](https://github.com/adwaithsuvish/caesar-cipher)**<br>A Python implementation of a classic encryption technique. |
+| **[💻 Personal Website](https://github.com/adwaithsuvish/personal-website)**<br>A portfolio for showcasing projects and learning progress. | **More projects coming soon**<br>Currently building and learning new security tools. |
 
 ---
 
 ## 📊 GitHub activity
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=adwaithsuvish&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
-    </td>
-    <td width="50%" align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adwaithsuvish&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adwaithsuvish&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adwaithsuvish&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+</p>
+
+### Contribution calendar
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=adwaithsuvish&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution graph" />
+  <a href="https://github.com/adwaithsuvish">
+    <img src="https://ghchart.rshah.org/58A6FF/adwaithsuvish" alt="Adwaith Suvish's GitHub contribution calendar" />
+  </a>
 </p>
 
 ---
